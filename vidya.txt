@@ -1,2 +1,9 @@
+<<<<<<< HEAD
 hi vidya .
+<<<<<<< HEAD
 this is my upstream
+=======
+=======
+work in progress
+>>>>>>> 28d612b (Random chanhes)
+>>>>>>> fcbf680 (vidya.txt)
